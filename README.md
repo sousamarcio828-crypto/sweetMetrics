@@ -17,7 +17,7 @@ Sistema simples em linha de comando (CLI) desenvolvido em Python para calcular o
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/sousamarcio828-cripto/sweetMetrics.git
+   git clone https://github.com/sousamarcio828-crypto/sweetMetrics.git
    cd sweetMetrics
    ```
 
