@@ -1,0 +1,11 @@
+# Banco de dados e arquivos gerados em execução
+*.db
+*.sqlite3
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
